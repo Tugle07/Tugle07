@@ -20,7 +20,7 @@
 
 ---
 
-### Về mình
+### About
 
 - ⚡ Backend, automation & AI-assisted tooling.
 - 🐧 Grinding C++ for competitive programming.
@@ -28,7 +28,7 @@
 
 ---
 
-### 🛠️ Ngôn ngữ & Công cụ
+### 🛠️ Tech Stack
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -38,7 +38,7 @@
 
 ---
 
-### 📈 Thống kê GitHub
+### 📈 GitHub Stats
 
 <div align="center">
   <a href="https://github.com/Tugle07">
